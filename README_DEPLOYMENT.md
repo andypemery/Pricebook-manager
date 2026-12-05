@@ -1,5 +1,7 @@
 # Deployment Guide
 
+**MANDATORY RELEASE GATE — 5 December 2026:** The [Shared Preview, personal acceptance and separate Production approval policy](docs/axiom-standards/DEVELOPMENT_AND_RELEASE_SAFETY.md#mandatory-shared-preview-and-production-approval) applies before any application-code publication or deployment described below. Commands, automatic main deployments, hotfixes and prior/bounded authority do not bypass it. Do not deploy unreviewed changes directly to Production.
+
 ## Before deploying
 
 Make sure the project has these Vercel environment variables before the build runs:
